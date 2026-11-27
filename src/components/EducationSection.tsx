@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import AnimatedSection from "./AnimatedSection";
 
 const education = [
-  { title: "B.Tech – Computer Science Engineering", place: "Lovely Professional University", detail: "CGPA: 6.41", year: "2023 – 2027" },
+  { title: "B.Tech – Computer Science Engineering", place: "Lovely Professional University", detail: "CGPA: 6.82", year: "2023 – 2027" },
   { title: "Class 12 (Intermediate)", place: "Senior Secondary", detail: "70.8%", year: "2022" },
   { title: "Class 10 (Matriculation)", place: "Secondary School", detail: "74.2%", year: "2020" },
 ];

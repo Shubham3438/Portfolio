@@ -109,7 +109,7 @@ const HeroSection = () => {
                 View My Work
               </motion.a>
               <motion.a
-                href="https://drive.google.com/file/d/1RS7LP9P26gwK3ko-7RTJBEsQ7jPjue9G/view?usp=sharing"
+                href="https://drive.google.com/file/d/19n3qyNcC_UXUl9lp2TY7JMtD45fq7L7q/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="neon-button-outline"
